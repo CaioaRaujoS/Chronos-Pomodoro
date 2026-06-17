@@ -1,5 +1,8 @@
-import styles from './Heading.module.css'
+import styles from './Heading.module.css';
 
-export function Heading() {
-  return <h1 className={styles.heading}>Ola, Mundo!</h1>;
+type HeadingProps = {
+  children: string;
+};
+export function Heading({ children }: HeadingProps) {
+  return <h1 className={styles.heading}>{children}</h1>;
 }
